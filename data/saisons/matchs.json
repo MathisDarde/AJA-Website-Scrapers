@@ -162,10 +162,10 @@
     "dom_ext": "D",
     "adversaire": "Marseille",
     "adversaire_id": "244",
-    "resultat": "-:-",
-    "buts_aja": null,
-    "buts_adversaire": null,
-    "spectateurs": ""
+    "resultat": "0:2",
+    "buts_aja": 0,
+    "buts_adversaire": 2,
+    "spectateurs": "17.224"
   },
   {
     "seasonId": 2026,
