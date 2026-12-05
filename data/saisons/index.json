@@ -9,14 +9,14 @@
     },
     "equipes": 18,
     "aja": {
-      "position": 16,
-      "points": 11,
-      "matchs_joues": 12,
+      "position": 15,
+      "points": 12,
+      "matchs_joues": 13,
       "gagnes": 3,
-      "nuls": 2,
+      "nuls": 3,
       "perdus": 7,
-      "buts_marques": 14,
-      "buts_encaisses": 27
+      "buts_marques": 15,
+      "buts_encaisses": 28
     }
   },
   {
