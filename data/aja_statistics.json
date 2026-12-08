@@ -64,22 +64,6 @@
     "minutes": "853'"
   },
   {
-    "numero": "20",
-    "nom": "Sinaly Diomandé",
-    "age": "25",
-    "position": "Défenseur central",
-    "matches": "13",
-    "titularisations": "6",
-    "goals": "0",
-    "assists": "0",
-    "yellow_cards": "2",
-    "red_cards": 0,
-    "substitutions_in": "0",
-    "substitutions_out": "0",
-    "points_per_match": "0,33",
-    "minutes": "540'"
-  },
-  {
     "numero": "4",
     "nom": "Axel Tuanzebe",
     "age": "29",
@@ -96,6 +80,22 @@
     "minutes": "765'"
   },
   {
+    "numero": "20",
+    "nom": "Sinaly Diomandé",
+    "age": "25",
+    "position": "Défenseur central",
+    "matches": "13",
+    "titularisations": "6",
+    "goals": "0",
+    "assists": "0",
+    "yellow_cards": "2",
+    "red_cards": 0,
+    "substitutions_in": "0",
+    "substitutions_out": "0",
+    "points_per_match": "0,33",
+    "minutes": "540'"
+  },
+  {
     "numero": "24",
     "nom": "Bryan Okoh",
     "age": "23",
@@ -110,22 +110,6 @@
     "substitutions_out": "0",
     "points_per_match": "0",
     "minutes": "-"
-  },
-  {
-    "numero": "29",
-    "nom": "Marvin Senaya",
-    "age": "25",
-    "position": "Arrière droit",
-    "matches": "5",
-    "titularisations": "5",
-    "goals": "0",
-    "assists": "1",
-    "yellow_cards": "1",
-    "red_cards": 0,
-    "substitutions_in": "1",
-    "substitutions_out": "4",
-    "points_per_match": "0,40",
-    "minutes": "335'"
   },
   {
     "numero": "27",
@@ -160,20 +144,20 @@
     "minutes": "567'"
   },
   {
-    "numero": "35",
-    "nom": "Elikya Legros",
-    "age": "18",
-    "position": "Défenseur central",
-    "matches": "8",
+    "numero": "29",
+    "nom": "Marvin Senaya",
+    "age": "25",
+    "position": "Arrière droit",
+    "matches": "5",
     "titularisations": "5",
     "goals": "0",
-    "assists": "0",
+    "assists": "1",
     "yellow_cards": "1",
     "red_cards": 0,
-    "substitutions_in": "3",
-    "substitutions_out": "2",
-    "points_per_match": "0,60",
-    "minutes": "156'"
+    "substitutions_in": "1",
+    "substitutions_out": "4",
+    "points_per_match": "0,40",
+    "minutes": "335'"
   },
   {
     "numero": "22",
@@ -190,6 +174,22 @@
     "substitutions_out": "3",
     "points_per_match": "1,09",
     "minutes": "816'"
+  },
+  {
+    "numero": "35",
+    "nom": "Elikya Legros",
+    "age": "18",
+    "position": "Défenseur central",
+    "matches": "8",
+    "titularisations": "5",
+    "goals": "0",
+    "assists": "0",
+    "yellow_cards": "1",
+    "red_cards": 0,
+    "substitutions_in": "3",
+    "substitutions_out": "2",
+    "points_per_match": "0,60",
+    "minutes": "156'"
   },
   {
     "numero": "93",
@@ -288,22 +288,6 @@
     "minutes": "872'"
   },
   {
-    "numero": "46",
-    "nom": "Arthur Piedfort",
-    "age": "21",
-    "position": "Milieu défensif",
-    "matches": "13",
-    "titularisations": "12",
-    "goals": "0",
-    "assists": "0",
-    "yellow_cards": "1",
-    "red_cards": 0,
-    "substitutions_in": "5",
-    "substitutions_out": "6",
-    "points_per_match": "1,00",
-    "minutes": "595'"
-  },
-  {
     "numero": "28",
     "nom": "Romain Faivre",
     "age": "28",
@@ -336,6 +320,22 @@
     "minutes": "953'"
   },
   {
+    "numero": "46",
+    "nom": "Arthur Piedfort",
+    "age": "21",
+    "position": "Milieu défensif",
+    "matches": "13",
+    "titularisations": "12",
+    "goals": "0",
+    "assists": "0",
+    "yellow_cards": "1",
+    "red_cards": 0,
+    "substitutions_in": "5",
+    "substitutions_out": "6",
+    "points_per_match": "1,00",
+    "minutes": "595'"
+  },
+  {
     "numero": "17",
     "nom": "Pierre Ekwah",
     "age": "24",
@@ -352,22 +352,6 @@
     "minutes": "383'"
   },
   {
-    "numero": "18",
-    "nom": "Assane Dioussé",
-    "age": "29",
-    "position": "Milieu défensif",
-    "matches": "-",
-    "titularisations": "Pas dans l'effectif cette saison",
-    "goals": "0",
-    "assists": "0",
-    "yellow_cards": "0",
-    "red_cards": 0,
-    "substitutions_in": "0",
-    "substitutions_out": "0",
-    "points_per_match": "0",
-    "minutes": "-"
-  },
-  {
     "numero": "34",
     "nom": "Lamfia Dioubaté",
     "age": "19",
@@ -382,6 +366,22 @@
     "substitutions_out": "0",
     "points_per_match": "0,17",
     "minutes": "84'"
+  },
+  {
+    "numero": "18",
+    "nom": "Assane Dioussé",
+    "age": "29",
+    "position": "Milieu défensif",
+    "matches": "-",
+    "titularisations": "Pas dans l'effectif cette saison",
+    "goals": "0",
+    "assists": "0",
+    "yellow_cards": "0",
+    "red_cards": 0,
+    "substitutions_in": "0",
+    "substitutions_out": "0",
+    "points_per_match": "0",
+    "minutes": "-"
   },
   {
     "numero": "36",
@@ -544,6 +544,22 @@
     "minutes": "207'"
   },
   {
+    "numero": "-",
+    "nom": "Youssef Khoudda",
+    "age": "19",
+    "position": "Avant-centre",
+    "matches": "7",
+    "titularisations": "3",
+    "goals": "0",
+    "assists": "0",
+    "yellow_cards": "0",
+    "red_cards": 0,
+    "substitutions_in": "3",
+    "substitutions_out": "0",
+    "points_per_match": "0,33",
+    "minutes": "21'"
+  },
+  {
     "numero": "31",
     "nom": "Ryan Rodin",
     "age": "20",
@@ -574,22 +590,6 @@
     "substitutions_out": "0",
     "points_per_match": "0",
     "minutes": "-"
-  },
-  {
-    "numero": "-",
-    "nom": "Youssef Khoudda",
-    "age": "19",
-    "position": "Avant-centre",
-    "matches": "7",
-    "titularisations": "3",
-    "goals": "0",
-    "assists": "0",
-    "yellow_cards": "0",
-    "red_cards": 0,
-    "substitutions_in": "3",
-    "substitutions_out": "0",
-    "points_per_match": "0,33",
-    "minutes": "21'"
   },
   {
     "numero": "44",
