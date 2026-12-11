@@ -190,9 +190,9 @@
     "dom_ext": "D",
     "adversaire": "Toulouse",
     "adversaire_id": "415",
-    "resultat": "-:-",
-    "buts_aja": null,
-    "buts_adversaire": null,
+    "resultat": "1:1",
+    "buts_aja": 1,
+    "buts_adversaire": 1,
     "spectateurs": ""
   },
   {
