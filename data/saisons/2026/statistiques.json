@@ -21,15 +21,15 @@
     "age": "32",
     "position": "Gardien de but",
     "matches": "14",
-    "titularisations": "8",
+    "titularisations": "9",
     "goals": "0",
     "assists": "0",
     "yellow_cards": "2",
     "red_cards": 0,
     "substitutions_in": "0",
     "substitutions_out": "0",
-    "points_per_match": "0,88",
-    "minutes": "720'"
+    "points_per_match": "0,78",
+    "minutes": "840'"
   },
   {
     "numero": "37",
@@ -69,15 +69,15 @@
     "age": "29",
     "position": "Défenseur central",
     "matches": "9",
-    "titularisations": "9",
+    "titularisations": "10",
     "goals": "0",
     "assists": "0",
     "yellow_cards": "0",
     "red_cards": 1,
     "substitutions_in": "0",
     "substitutions_out": "0",
-    "points_per_match": "1,22",
-    "minutes": "765'"
+    "points_per_match": "1,10",
+    "minutes": "885'"
   },
   {
     "numero": "20",
@@ -101,15 +101,15 @@
     "age": "23",
     "position": "Défenseur central",
     "matches": "-",
-    "titularisations": "Pas dans l'effectif cette saison",
+    "titularisations": "1",
     "goals": "0",
     "assists": "0",
     "yellow_cards": "0",
     "red_cards": 0,
     "substitutions_in": "0",
-    "substitutions_out": "0",
-    "points_per_match": "0",
-    "minutes": "-"
+    "substitutions_out": "1",
+    "points_per_match": "0,00",
+    "minutes": "59'"
   },
   {
     "numero": "27",
@@ -133,15 +133,15 @@
     "age": "22",
     "position": "Défenseur central",
     "matches": "12",
-    "titularisations": "10",
+    "titularisations": "11",
     "goals": "0",
     "assists": "1",
     "yellow_cards": "2",
     "red_cards": 1,
     "substitutions_in": "3",
     "substitutions_out": "1",
-    "points_per_match": "1,30",
-    "minutes": "568'"
+    "points_per_match": "1,18",
+    "minutes": "658'"
   },
   {
     "numero": "29",
@@ -149,15 +149,15 @@
     "age": "25",
     "position": "Arrière droit",
     "matches": "6",
-    "titularisations": "6",
+    "titularisations": "7",
     "goals": "0",
     "assists": "1",
     "yellow_cards": "1",
     "red_cards": 0,
-    "substitutions_in": "1",
+    "substitutions_in": "2",
     "substitutions_out": "5",
-    "points_per_match": "0,50",
-    "minutes": "425'"
+    "points_per_match": "0,43",
+    "minutes": "456'"
   },
   {
     "numero": "22",
@@ -165,15 +165,15 @@
     "age": "24",
     "position": "Arrière gauche",
     "matches": "13",
-    "titularisations": "12",
+    "titularisations": "13",
     "goals": "0",
     "assists": "0",
     "yellow_cards": "0",
     "red_cards": 0,
-    "substitutions_in": "3",
+    "substitutions_in": "4",
     "substitutions_out": "3",
-    "points_per_match": "1,08",
-    "minutes": "834'"
+    "points_per_match": "1,00",
+    "minutes": "883'"
   },
   {
     "numero": "35",
@@ -229,15 +229,15 @@
     "age": "20",
     "position": "Arrière gauche",
     "matches": "12",
-    "titularisations": "10",
+    "titularisations": "11",
     "goals": "0",
     "assists": "1",
-    "yellow_cards": "3",
+    "yellow_cards": "4",
     "red_cards": 0,
     "substitutions_in": "8",
-    "substitutions_out": "1",
-    "points_per_match": "0,90",
-    "minutes": "297'"
+    "substitutions_out": "2",
+    "points_per_match": "0,82",
+    "minutes": "368'"
   },
   {
     "numero": "-",
@@ -325,15 +325,15 @@
     "age": "24",
     "position": "Milieu central",
     "matches": "14",
-    "titularisations": "14",
+    "titularisations": "15",
     "goals": "0",
     "assists": "0",
     "yellow_cards": "2",
     "red_cards": 0,
     "substitutions_in": "2",
     "substitutions_out": "7",
-    "points_per_match": "0,93",
-    "minutes": "1.043'"
+    "points_per_match": "0,87",
+    "minutes": "1.163'"
   },
   {
     "numero": "46",
@@ -341,15 +341,15 @@
     "age": "21",
     "position": "Milieu défensif",
     "matches": "14",
-    "titularisations": "13",
+    "titularisations": "14",
     "goals": "0",
     "assists": "0",
     "yellow_cards": "1",
     "red_cards": 0,
     "substitutions_in": "5",
     "substitutions_out": "6",
-    "points_per_match": "1,00",
-    "minutes": "685'"
+    "points_per_match": "0,93",
+    "minutes": "805'"
   },
   {
     "numero": "17",
@@ -357,15 +357,15 @@
     "age": "24",
     "position": "Milieu défensif",
     "matches": "12",
-    "titularisations": "10",
+    "titularisations": "11",
     "goals": "0",
     "assists": "0",
     "yellow_cards": "1",
     "red_cards": 0,
     "substitutions_in": "5",
     "substitutions_out": "3",
-    "points_per_match": "1,00",
-    "minutes": "455'"
+    "points_per_match": "0,91",
+    "minutes": "575'"
   },
   {
     "numero": "34",
@@ -373,15 +373,15 @@
     "age": "19",
     "position": "Milieu défensif",
     "matches": "13",
-    "titularisations": "6",
+    "titularisations": "7",
     "goals": "0",
     "assists": "0",
     "yellow_cards": "2",
     "red_cards": 1,
     "substitutions_in": "6",
-    "substitutions_out": "0",
-    "points_per_match": "0,17",
-    "minutes": "84'"
+    "substitutions_out": "1",
+    "points_per_match": "0,14",
+    "minutes": "143'"
   },
   {
     "numero": "18",
@@ -469,15 +469,15 @@
     "age": "23",
     "position": "Avant-centre",
     "matches": "10",
-    "titularisations": "10",
+    "titularisations": "11",
     "goals": "1",
     "assists": "0",
     "yellow_cards": "1",
     "red_cards": 0,
     "substitutions_in": "3",
     "substitutions_out": "7",
-    "points_per_match": "0,90",
-    "minutes": "505'"
+    "points_per_match": "0,82",
+    "minutes": "595'"
   },
   {
     "numero": "-",
@@ -501,15 +501,15 @@
     "age": "21",
     "position": "Ailier gauche",
     "matches": "13",
-    "titularisations": "7",
+    "titularisations": "8",
     "goals": "0",
     "assists": "0",
     "yellow_cards": "0",
     "red_cards": 0,
     "substitutions_in": "6",
-    "substitutions_out": "1",
-    "points_per_match": "0,43",
-    "minutes": "181'"
+    "substitutions_out": "2",
+    "points_per_match": "0,38",
+    "minutes": "260'"
   },
   {
     "numero": "-",
@@ -549,15 +549,15 @@
     "age": "19",
     "position": "Avant-centre",
     "matches": "8",
-    "titularisations": "3",
+    "titularisations": "4",
     "goals": "0",
     "assists": "0",
     "yellow_cards": "0",
     "red_cards": 0,
-    "substitutions_in": "3",
+    "substitutions_in": "4",
     "substitutions_out": "0",
-    "points_per_match": "0,33",
-    "minutes": "21'"
+    "points_per_match": "0,25",
+    "minutes": "32'"
   },
   {
     "numero": "31",
@@ -597,14 +597,14 @@
     "age": "18",
     "position": "Ailier droit",
     "matches": "3",
-    "titularisations": "2",
+    "titularisations": "3",
     "goals": "0",
     "assists": "0",
     "yellow_cards": "1",
     "red_cards": 0,
-    "substitutions_in": "0",
+    "substitutions_in": "1",
     "substitutions_out": "2",
-    "points_per_match": "1,00",
-    "minutes": "103'"
+    "points_per_match": "0,67",
+    "minutes": "134'"
   }
 ]
