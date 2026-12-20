@@ -20,7 +20,7 @@
     "nom": "Paul Nardi",
     "age": "32",
     "position": "Gardien de but",
-    "matches": "14",
+    "matches": "15",
     "titularisations": "9",
     "goals": "0",
     "assists": "0",
@@ -28,8 +28,8 @@
     "red_cards": 0,
     "substitutions_in": "0",
     "substitutions_out": "0",
-    "points_per_match": "0,78",
-    "minutes": "840'"
+    "points_per_match": "1,11",
+    "minutes": "810'"
   },
   {
     "numero": "37",
@@ -48,11 +48,27 @@
     "minutes": "-"
   },
   {
+    "numero": "-",
+    "nom": "Rayann Amedivlo",
+    "age": "20",
+    "position": "Gardien de but",
+    "matches": "1",
+    "titularisations": "N'a pas été utilisé cette saison",
+    "goals": "0",
+    "assists": "0",
+    "yellow_cards": "0",
+    "red_cards": 0,
+    "substitutions_in": "0",
+    "substitutions_out": "0",
+    "points_per_match": "0",
+    "minutes": "-"
+  },
+  {
     "numero": "92",
     "nom": "Clément Akpa",
     "age": "25",
     "position": "Défenseur central",
-    "matches": "13",
+    "matches": "14",
     "titularisations": "11",
     "goals": "0",
     "assists": "0",
@@ -68,7 +84,7 @@
     "nom": "Axel Tuanzebe",
     "age": "29",
     "position": "Défenseur central",
-    "matches": "9",
+    "matches": "10",
     "titularisations": "10",
     "goals": "0",
     "assists": "0",
@@ -76,15 +92,15 @@
     "red_cards": 1,
     "substitutions_in": "0",
     "substitutions_out": "0",
-    "points_per_match": "1,10",
-    "minutes": "885'"
+    "points_per_match": "1,40",
+    "minutes": "855'"
   },
   {
     "numero": "20",
     "nom": "Sinaly Diomandé",
     "age": "25",
     "position": "Défenseur central",
-    "matches": "14",
+    "matches": "15",
     "titularisations": "7",
     "goals": "0",
     "assists": "0",
@@ -100,7 +116,7 @@
     "nom": "Bryan Okoh",
     "age": "23",
     "position": "Défenseur central",
-    "matches": "-",
+    "matches": "1",
     "titularisations": "1",
     "goals": "0",
     "assists": "0",
@@ -108,7 +124,7 @@
     "red_cards": 0,
     "substitutions_in": "0",
     "substitutions_out": "1",
-    "points_per_match": "0,00",
+    "points_per_match": "3,00",
     "minutes": "59'"
   },
   {
@@ -132,7 +148,7 @@
     "nom": "Christ Makosso",
     "age": "22",
     "position": "Défenseur central",
-    "matches": "12",
+    "matches": "13",
     "titularisations": "11",
     "goals": "0",
     "assists": "1",
@@ -140,7 +156,7 @@
     "red_cards": 1,
     "substitutions_in": "3",
     "substitutions_out": "1",
-    "points_per_match": "1,18",
+    "points_per_match": "1,45",
     "minutes": "658'"
   },
   {
@@ -148,7 +164,7 @@
     "nom": "Marvin Senaya",
     "age": "25",
     "position": "Arrière droit",
-    "matches": "6",
+    "matches": "7",
     "titularisations": "7",
     "goals": "0",
     "assists": "1",
@@ -156,7 +172,7 @@
     "red_cards": 0,
     "substitutions_in": "2",
     "substitutions_out": "5",
-    "points_per_match": "0,43",
+    "points_per_match": "0,86",
     "minutes": "456'"
   },
   {
@@ -164,7 +180,7 @@
     "nom": "Fredrik Oppegård",
     "age": "24",
     "position": "Arrière gauche",
-    "matches": "13",
+    "matches": "14",
     "titularisations": "13",
     "goals": "0",
     "assists": "0",
@@ -172,8 +188,8 @@
     "red_cards": 0,
     "substitutions_in": "4",
     "substitutions_out": "3",
-    "points_per_match": "1,00",
-    "minutes": "883'"
+    "points_per_match": "1,23",
+    "minutes": "853'"
   },
   {
     "numero": "35",
@@ -212,7 +228,7 @@
     "nom": "Telli Siwe",
     "age": "22",
     "position": "Défenseur central",
-    "matches": "7",
+    "matches": "8",
     "titularisations": "5",
     "goals": "0",
     "assists": "0",
@@ -228,7 +244,7 @@
     "nom": "Rayan Mandengue",
     "age": "20",
     "position": "Arrière gauche",
-    "matches": "12",
+    "matches": "13",
     "titularisations": "11",
     "goals": "0",
     "assists": "1",
@@ -236,7 +252,7 @@
     "red_cards": 0,
     "substitutions_in": "8",
     "substitutions_out": "2",
-    "points_per_match": "0,82",
+    "points_per_match": "1,09",
     "minutes": "368'"
   },
   {
@@ -324,7 +340,7 @@
     "nom": "Naouirou Ahamada",
     "age": "24",
     "position": "Milieu central",
-    "matches": "14",
+    "matches": "15",
     "titularisations": "15",
     "goals": "0",
     "assists": "0",
@@ -332,15 +348,15 @@
     "red_cards": 0,
     "substitutions_in": "2",
     "substitutions_out": "7",
-    "points_per_match": "0,87",
-    "minutes": "1.163'"
+    "points_per_match": "1,07",
+    "minutes": "1.133'"
   },
   {
     "numero": "46",
     "nom": "Arthur Piedfort",
     "age": "21",
     "position": "Milieu défensif",
-    "matches": "14",
+    "matches": "15",
     "titularisations": "14",
     "goals": "0",
     "assists": "0",
@@ -348,15 +364,15 @@
     "red_cards": 0,
     "substitutions_in": "5",
     "substitutions_out": "6",
-    "points_per_match": "0,93",
-    "minutes": "805'"
+    "points_per_match": "1,14",
+    "minutes": "775'"
   },
   {
     "numero": "17",
     "nom": "Pierre Ekwah",
     "age": "24",
     "position": "Milieu défensif",
-    "matches": "12",
+    "matches": "13",
     "titularisations": "11",
     "goals": "0",
     "assists": "0",
@@ -364,15 +380,15 @@
     "red_cards": 0,
     "substitutions_in": "5",
     "substitutions_out": "3",
-    "points_per_match": "0,91",
-    "minutes": "575'"
+    "points_per_match": "1,18",
+    "minutes": "545'"
   },
   {
     "numero": "34",
     "nom": "Lamfia Dioubaté",
     "age": "19",
     "position": "Milieu défensif",
-    "matches": "13",
+    "matches": "14",
     "titularisations": "7",
     "goals": "0",
     "assists": "0",
@@ -380,7 +396,7 @@
     "red_cards": 1,
     "substitutions_in": "6",
     "substitutions_out": "1",
-    "points_per_match": "0,14",
+    "points_per_match": "0,57",
     "minutes": "143'"
   },
   {
@@ -468,7 +484,7 @@
     "nom": "Rémy Labeau Lascary",
     "age": "23",
     "position": "Avant-centre",
-    "matches": "10",
+    "matches": "11",
     "titularisations": "11",
     "goals": "1",
     "assists": "0",
@@ -476,7 +492,7 @@
     "red_cards": 0,
     "substitutions_in": "3",
     "substitutions_out": "7",
-    "points_per_match": "0,82",
+    "points_per_match": "1,09",
     "minutes": "595'"
   },
   {
@@ -500,7 +516,7 @@
     "nom": "Aristide Zossou",
     "age": "21",
     "position": "Ailier gauche",
-    "matches": "13",
+    "matches": "14",
     "titularisations": "8",
     "goals": "0",
     "assists": "0",
@@ -508,8 +524,8 @@
     "red_cards": 0,
     "substitutions_in": "6",
     "substitutions_out": "2",
-    "points_per_match": "0,38",
-    "minutes": "260'"
+    "points_per_match": "0,75",
+    "minutes": "259'"
   },
   {
     "numero": "-",
@@ -548,7 +564,7 @@
     "nom": "Youssef Khoudda",
     "age": "19",
     "position": "Avant-centre",
-    "matches": "8",
+    "matches": "9",
     "titularisations": "4",
     "goals": "0",
     "assists": "0",
@@ -556,8 +572,8 @@
     "red_cards": 0,
     "substitutions_in": "4",
     "substitutions_out": "0",
-    "points_per_match": "0,25",
-    "minutes": "32'"
+    "points_per_match": "1,00",
+    "minutes": "33'"
   },
   {
     "numero": "31",
@@ -580,7 +596,7 @@
     "nom": "Xiangxin Wei",
     "age": "18",
     "position": "Avant-centre",
-    "matches": "2",
+    "matches": "3",
     "titularisations": "N'a pas été utilisé cette saison",
     "goals": "0",
     "assists": "0",
@@ -596,7 +612,7 @@
     "nom": "Mamoudou Cissokho",
     "age": "19",
     "position": "Ailier droit",
-    "matches": "3",
+    "matches": "4",
     "titularisations": "3",
     "goals": "0",
     "assists": "0",
@@ -604,7 +620,7 @@
     "red_cards": 0,
     "substitutions_in": "1",
     "substitutions_out": "2",
-    "points_per_match": "0,67",
+    "points_per_match": "1,67",
     "minutes": "134'"
   }
 ]
